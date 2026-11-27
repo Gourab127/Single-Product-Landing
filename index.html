@@ -16,11 +16,6 @@
       color: #f1f5f9;
       font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
-    .pulse-dot { animation: pulseDot 1.4s infinite; }
-    @keyframes pulseDot {
-      0%, 100% { transform: scale(1); opacity: 1; }
-      50% { transform: scale(1.35); opacity: 0.65; }
-    }
   </style>
 </head>
 <body class="min-h-screen pb-24">
@@ -85,20 +80,20 @@
               <span class="absolute top-3 left-3 px-3 py-1 rounded-full text-[11px] font-black bg-slate-950/85 text-emerald-300 border border-emerald-400/45">
                 FLAGSHIP 3D EDITION
               </span>
-              <span id="heroStockBadge" class="absolute top-3 right-3 px-3 py-1 rounded-full text-[11px] font-extrabold bg-amber-500/20 text-amber-300 border border-amber-400/45">
+              <span class="absolute top-3 right-3 px-3 py-1 rounded-full text-[11px] font-extrabold bg-amber-500/20 text-amber-300 border border-amber-400/45">
                 IN STOCK • FAST DISPATCH
               </span>
             </div>
 
             <!-- 3 Quick View Angle Switchers -->
             <div class="grid grid-cols-3 gap-2.5">
-              <button type="button" onclick="selectHeroAngle('watch')" id="angleWatchBtn" class="py-2 px-2 rounded-xl text-[11px] font-black bg-emerald-500/20 text-emerald-200 border border-emerald-400/50 cursor-pointer">
+              <button type="button" onclick="selectHeroAngle('watch')" class="py-2 px-2 rounded-xl text-[11px] font-black bg-emerald-500/20 text-emerald-200 border border-emerald-400/50 cursor-pointer">
                 3D Watch View
               </button>
-              <button type="button" onclick="selectHeroAngle('glasses')" id="angleGlassesBtn" class="py-2 px-2 rounded-xl text-[11px] font-bold bg-slate-900 text-slate-300 border border-slate-700 hover:border-sky-400 cursor-pointer">
+              <button type="button" onclick="selectHeroAngle('glasses')" class="py-2 px-2 rounded-xl text-[11px] font-bold bg-slate-900 text-slate-300 border border-slate-700 hover:border-sky-400 cursor-pointer">
                 3D Eyewear View
               </button>
-              <button type="button" onclick="selectHeroAngle('combo')" id="angleComboBtn" class="py-2 px-2 rounded-xl text-[11px] font-bold bg-slate-900 text-slate-300 border border-slate-700 hover:border-purple-400 cursor-pointer">
+              <button type="button" onclick="selectHeroAngle('combo')" class="py-2 px-2 rounded-xl text-[11px] font-bold bg-slate-900 text-slate-300 border border-slate-700 hover:border-purple-400 cursor-pointer">
                 3D Dock & Audio View
               </button>
             </div>
@@ -215,10 +210,10 @@
         </div>
       </div>
 
-      <!-- 3 Key Product Highlights with Large 3D Visuals -->
+      <!-- 3 Key Product Highlights with Large 3D Canvas PNG Visuals -->
       <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
         <div class="rounded-2xl bg-slate-900/95 border border-slate-800 overflow-hidden shadow-xl">
-          <img id="featImg1" src="" alt="Precision 3D Dial" class="w-full h-52 object-cover block border-b border-slate-800" />
+          <img id="featImg1" src="" alt="Precision 3D Hardware" class="w-full h-56 object-cover block border-b border-slate-800" />
           <div class="p-4">
             <h3 class="text-sm font-black text-white">Precision 3D Hardware</h3>
             <p class="text-xs text-slate-300 mt-1 leading-relaxed">
@@ -228,7 +223,7 @@
         </div>
 
         <div class="rounded-2xl bg-slate-900/95 border border-slate-800 overflow-hidden shadow-xl">
-          <img id="featImg2" src="" alt="Optical & Smart Styling" class="w-full h-52 object-cover block border-b border-slate-800" />
+          <img id="featImg2" src="" alt="Smart Wear and Eyewear" class="w-full h-56 object-cover block border-b border-slate-800" />
           <div class="p-4">
             <h3 class="text-sm font-black text-white">Smart Wear & Eyewear</h3>
             <p class="text-xs text-slate-300 mt-1 leading-relaxed">
@@ -238,7 +233,7 @@
         </div>
 
         <div class="rounded-2xl bg-slate-900/95 border border-slate-800 overflow-hidden shadow-xl">
-          <img id="featImg3" src="" alt="Fast Power & Audio" class="w-full h-52 object-cover block border-b border-slate-800" />
+          <img id="featImg3" src="" alt="All-Day Power and Audio" class="w-full h-56 object-cover block border-b border-slate-800" />
           <div class="p-4">
             <h3 class="text-sm font-black text-white">All-Day Power & Audio</h3>
             <p class="text-xs text-slate-300 mt-1 leading-relaxed">
@@ -353,7 +348,6 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <!-- Deposit -->
           <div class="rounded-2xl bg-gradient-to-br from-emerald-600/20 via-teal-950/40 to-slate-950 border border-emerald-400/45 p-4 space-y-3">
             <h3 class="text-base font-black text-emerald-300"><i class="fas fa-arrow-down mr-1.5"></i>Deposit Funds</h3>
             <div>
@@ -373,7 +367,6 @@
             </button>
           </div>
 
-          <!-- Withdraw -->
           <div class="rounded-2xl bg-gradient-to-br from-amber-600/20 via-orange-950/40 to-slate-950 border border-amber-400/45 p-4 space-y-3">
             <h3 class="text-base font-black text-amber-300"><i class="fas fa-arrow-up mr-1.5"></i>Withdraw Funds</h3>
             <div>
@@ -406,7 +399,7 @@
       </div>
     </section>
 
-    <!-- Styled App Footer Card (Named After Single Product Landing Page) -->
+    <!-- Styled App Footer Card -->
     <footer class="mt-6 rounded-3xl bg-gradient-to-b from-slate-900/95 to-slate-950 border border-emerald-500/30 px-5 py-6 text-center shadow-xl">
       <div class="text-lg font-black text-white tracking-tight">Single Product Landing Page</div>
       <div class="text-xs text-slate-400 mt-1">MexGrid App Studio • 3D Product Showcase, Bag & Wallet Demo</div>
@@ -420,7 +413,7 @@
     </footer>
   </main>
 
-  <!-- ==================== OFFER INBOX POPUP MODAL (Order Now & Pay Now Inside) ==================== -->
+  <!-- ==================== OFFER INBOX POPUP MODAL ==================== -->
   <div id="offerModal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-md flex items-end sm:items-center justify-center p-3 overflow-y-auto">
     <div class="w-full max-w-5xl max-h-[92vh] overflow-y-auto rounded-3xl bg-slate-950 border border-emerald-500/50 p-5 sm:p-6 relative shadow-2xl">
       <button type="button" onclick="closeOfferInbox()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-slate-800 hover:bg-slate-700 text-white flex items-center justify-center cursor-pointer">
@@ -438,7 +431,6 @@
         </p>
       </div>
 
-      <!-- Currency Toggle -->
       <div class="flex flex-wrap items-center gap-2 mt-4">
         <span class="text-xs font-bold text-slate-400 mr-1">Checkout Currency:</span>
         <button type="button" id="currBtnINR" onclick="changeCurrency('INR')" class="px-4 py-2 rounded-xl text-xs font-black bg-gradient-to-r from-emerald-500 to-teal-500 text-white cursor-pointer">
@@ -449,10 +441,8 @@
         </button>
       </div>
 
-      <!-- 3 Distinct Tiers for Single Product Landing Page -->
       <div id="offerTiersGrid" class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4"></div>
 
-      <!-- Summary + Order Now & Pay Now -->
       <div class="mt-5 rounded-2xl bg-gradient-to-r from-slate-900 via-emerald-950/35 to-slate-900 border border-emerald-500/40 p-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
         <div>
           <div id="selectedOfferSummary" class="text-xs sm:text-sm font-black text-emerald-300"></div>
@@ -492,7 +482,7 @@
     </div>
   </div>
 
-  <!-- Fixed Bottom Navigation Bar (Demo Sections + Offer Only, NO Order/Pay here) -->
+  <!-- Fixed Bottom Navigation Bar -->
   <nav class="fixed bottom-0 inset-x-0 z-40 bg-slate-950/95 backdrop-blur-xl border-t border-emerald-500/35 px-2.5 py-2">
     <div class="max-w-2xl mx-auto grid grid-cols-5 gap-1.5">
       <button type="button" id="nav_tabLanding" onclick="switchTab('tabLanding')" class="py-2 px-1 rounded-xl text-[11px] font-extrabold flex flex-col items-center gap-0.5 bg-gradient-to-r from-emerald-500 to-teal-500 text-white cursor-pointer">
@@ -518,7 +508,6 @@
     const APP_TITLE = "Single Product Landing Page";
     const FALLBACK_WA = "919876543210";
 
-    // Distinct Pricing for Single Product Landing Page (20% OFF applied)
     const LANDING_PLANS = [
       {
         id: "basic",
@@ -549,74 +538,203 @@
       }
     ];
 
-    function make3DWatchRender(accent, titleText, subText) {
-      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="680" height="440" viewBox="0 0 680 440">
-        <defs>
-          <radialGradient id="wrbg" cx="50%" cy="44%" r="68%">
-            <stop offset="0%" stop-color="${accent}" stop-opacity="0.32"/><stop offset="55%" stop-color="#0f172a"/><stop offset="100%" stop-color="#030712"/>
-          </radialGradient>
-          <linearGradient id="wrmet" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stop-color="#f8fafc"/><stop offset="45%" stop-color="#64748b"/><stop offset="100%" stop-color="#1e293b"/>
-          </linearGradient>
-        </defs>
-        <rect width="680" height="440" fill="url(#wrbg)"/>
-        <ellipse cx="340" cy="390" rx="165" ry="24" fill="#000000" fill-opacity="0.6"/>
-        <rect x="280" y="14" width="120" height="78" rx="18" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/>
-        <rect x="280" y="322" width="120" height="76" rx="18" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/>
-        <rect x="444" y="162" width="18" height="44" rx="6" fill="url(#wrmet)"/>
-        <rect x="444" y="218" width="14" height="54" rx="5" fill="#475569"/>
-        <rect x="234" y="92" width="212" height="236" rx="50" fill="url(#wrmet)" stroke="#ffffff" stroke-width="2.5"/>
-        <rect x="248" y="106" width="184" height="208" rx="40" fill="#040814" stroke="${accent}" stroke-width="2.5"/>
-        <text x="340" y="144" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="900" fill="${accent}">${titleText}</text>
-        <text x="340" y="212" text-anchor="middle" font-family="system-ui,sans-serif" font-size="56" font-weight="900" fill="#ffffff">09:41</text>
-        <text x="340" y="254" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="800" fill="#e2e8f0">${subText}</text>
-        <text x="340" y="288" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="800" fill="#fbbf24">3D FLAGSHIP WEARABLE</text>
-      </svg>`;
-      return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
+    // Reliable HTML5 Canvas 3D PNG Renderer (works in every browser & Android WebView)
+    function roundRectPath(ctx, x, y, w, h, r) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.arcTo(x + w, y, x + w, y + h, r);
+      ctx.arcTo(x + w, y + h, x, y + h, r);
+      ctx.arcTo(x, y + h, x, y, r);
+      ctx.arcTo(x, y, x + w, y, r);
+      ctx.closePath();
     }
 
-    function make3DEyewearRender() {
-      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="680" height="440" viewBox="0 0 680 440">
-        <defs>
-          <radialGradient id="eybg" cx="50%" cy="45%" r="68%">
-            <stop offset="0%" stop-color="#0284c7" stop-opacity="0.30"/><stop offset="55%" stop-color="#0f172a"/><stop offset="100%" stop-color="#030712"/>
-          </radialGradient>
-          <linearGradient id="eylens" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45"/><stop offset="100%" stop-color="#020617" stop-opacity="0.94"/>
-          </linearGradient>
-        </defs>
-        <rect width="680" height="440" fill="url(#eybg)"/>
-        <ellipse cx="340" cy="390" rx="205" ry="24" fill="#000000" fill-opacity="0.6"/>
-        <path d="M 80 176 L 166 154" stroke="#64748b" stroke-width="15" stroke-linecap="round"/>
-        <path d="M 600 176 L 514 154" stroke="#64748b" stroke-width="15" stroke-linecap="round"/>
-        <path d="M 308 168 Q 340 146 372 168" fill="none" stroke="#e2e8f0" stroke-width="11" stroke-linecap="round"/>
-        <rect x="160" y="136" width="154" height="128" rx="36" fill="url(#eylens)" stroke="#f8fafc" stroke-width="8"/>
-        <rect x="366" y="136" width="154" height="128" rx="36" fill="url(#eylens)" stroke="#f8fafc" stroke-width="8"/>
-        <line x1="192" y1="158" x2="246" y2="242" stroke="#ffffff" stroke-opacity="0.34" stroke-width="8" stroke-linecap="round"/>
-        <line x1="398" y1="158" x2="452" y2="242" stroke="#ffffff" stroke-opacity="0.34" stroke-width="8" stroke-linecap="round"/>
-        <text x="340" y="328" text-anchor="middle" font-family="system-ui,sans-serif" font-size="16" font-weight="900" fill="#7dd3fc">3D OPTICAL & SMART LENS</text>
-      </svg>`;
-      return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
+    function render3DWatchPNG(accentHex, titleText, subText) {
+      const c = document.createElement("canvas");
+      c.width = 720; c.height = 460;
+      const ctx = c.getContext("2d");
+
+      const bg = ctx.createRadialGradient(360, 200, 40, 360, 230, 420);
+      bg.addColorStop(0, accentHex + "44");
+      bg.addColorStop(0.55, "#0f172a");
+      bg.addColorStop(1, "#030712");
+      ctx.fillStyle = bg;
+      ctx.fillRect(0, 0, 720, 460);
+
+      // Floor shadow
+      ctx.fillStyle = "rgba(0,0,0,0.6)";
+      ctx.beginPath();
+      ctx.ellipse(360, 412, 175, 24, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Top & bottom straps
+      ctx.fillStyle = "#1e293b";
+      roundRectPath(ctx, 300, 18, 120, 82, 16); ctx.fill();
+      roundRectPath(ctx, 300, 336, 120, 76, 16); ctx.fill();
+
+      // Side crown & button
+      const metal = ctx.createLinearGradient(250, 96, 470, 344);
+      metal.addColorStop(0, "#f8fafc");
+      metal.addColorStop(0.45, "#64748b");
+      metal.addColorStop(1, "#1e293b");
+      ctx.fillStyle = metal;
+      roundRectPath(ctx, 466, 172, 18, 46, 6); ctx.fill();
+      roundRectPath(ctx, 466, 230, 14, 54, 5); ctx.fill();
+
+      // 3D watch body
+      roundRectPath(ctx, 252, 98, 216, 244, 52);
+      ctx.fillStyle = metal;
+      ctx.fill();
+      ctx.lineWidth = 3;
+      ctx.strokeStyle = "#ffffff";
+      ctx.stroke();
+
+      // Screen
+      roundRectPath(ctx, 266, 112, 188, 216, 40);
+      ctx.fillStyle = "#040814";
+      ctx.fill();
+      ctx.lineWidth = 3;
+      ctx.strokeStyle = accentHex;
+      ctx.stroke();
+
+      ctx.fillStyle = accentHex;
+      ctx.font = "900 15px system-ui, sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText(titleText, 360, 150);
+
+      ctx.fillStyle = "#ffffff";
+      ctx.font = "900 60px system-ui, sans-serif";
+      ctx.fillText("09:41", 360, 224);
+
+      ctx.fillStyle = "#e2e8f0";
+      ctx.font = "800 15px system-ui, sans-serif";
+      ctx.fillText(subText, 360, 266);
+
+      ctx.fillStyle = "#fbbf24";
+      ctx.font = "800 13px system-ui, sans-serif";
+      ctx.fillText("3D FLAGSHIP WEARABLE", 360, 300);
+
+      return c.toDataURL("image/png");
     }
 
-    function make3DChargeDockRender() {
-      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="680" height="440" viewBox="0 0 680 440">
-        <defs>
-          <radialGradient id="dcbg" cx="50%" cy="45%" r="68%">
-            <stop offset="0%" stop-color="#a855f7" stop-opacity="0.30"/><stop offset="55%" stop-color="#0f172a"/><stop offset="100%" stop-color="#030712"/>
-          </radialGradient>
-        </defs>
-        <rect width="680" height="440" fill="url(#dcbg)"/>
-        <ellipse cx="340" cy="390" rx="180" ry="24" fill="#000000" fill-opacity="0.6"/>
-        <rect x="172" y="114" width="336" height="206" rx="38" fill="#1e293b" stroke="#c084fc" stroke-width="3"/>
-        <rect x="208" y="148" width="152" height="138" rx="24" fill="#020617" stroke="#34d399" stroke-width="2.5"/>
-        <text x="284" y="212" text-anchor="middle" font-family="system-ui,sans-serif" font-size="42" font-weight="900" fill="#34d399">100%</text>
-        <text x="284" y="248" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="800" fill="#d8b4fe">FAST POWER & AUDIO</text>
-        <circle cx="430" cy="184" r="20" fill="#0f172a" stroke="#38bdf8" stroke-width="3"/>
-        <circle cx="430" cy="248" r="20" fill="#0f172a" stroke="#c084fc" stroke-width="3"/>
-        <text x="340" y="352" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="900" fill="#e9d5ff">3D MAGNETIC CHARGING & AUDIO HUB</text>
-      </svg>`;
-      return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
+    function render3DEyewearPNG() {
+      const c = document.createElement("canvas");
+      c.width = 720; c.height = 460;
+      const ctx = c.getContext("2d");
+
+      const bg = ctx.createRadialGradient(360, 210, 40, 360, 230, 420);
+      bg.addColorStop(0, "rgba(56,189,248,0.28)");
+      bg.addColorStop(0.55, "#0f172a");
+      bg.addColorStop(1, "#030712");
+      ctx.fillStyle = bg;
+      ctx.fillRect(0, 0, 720, 460);
+
+      ctx.fillStyle = "rgba(0,0,0,0.6)";
+      ctx.beginPath();
+      ctx.ellipse(360, 412, 215, 24, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Arms & bridge
+      ctx.strokeStyle = "#94a3b8";
+      ctx.lineWidth = 15;
+      ctx.lineCap = "round";
+      ctx.beginPath();
+      ctx.moveTo(86, 186); ctx.lineTo(176, 162);
+      ctx.moveTo(634, 186); ctx.lineTo(544, 162);
+      ctx.stroke();
+
+      ctx.strokeStyle = "#f8fafc";
+      ctx.lineWidth = 11;
+      ctx.beginPath();
+      ctx.moveTo(328, 176);
+      ctx.quadraticCurveTo(360, 152, 392, 176);
+      ctx.stroke();
+
+      // Lenses
+      const drawLens = (x) => {
+        const lg = ctx.createLinearGradient(x, 144, x + 160, 276);
+        lg.addColorStop(0, "rgba(56,189,248,0.45)");
+        lg.addColorStop(1, "rgba(2,6,23,0.95)");
+        ctx.fillStyle = lg;
+        roundRectPath(ctx, x, 144, 160, 132, 38);
+        ctx.fill();
+        ctx.lineWidth = 8;
+        ctx.strokeStyle = "#e2e8f0";
+        ctx.stroke();
+
+        // Glare line
+        ctx.strokeStyle = "rgba(255,255,255,0.34)";
+        ctx.lineWidth = 8;
+        ctx.beginPath();
+        ctx.moveTo(x + 32, 166);
+        ctx.lineTo(x + 88, 254);
+        ctx.stroke();
+      };
+
+      drawLens(170);
+      drawLens(390);
+
+      ctx.fillStyle = "#7dd3fc";
+      ctx.font = "900 17px system-ui, sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText("3D OPTICAL & SMART LENS", 360, 344);
+
+      return c.toDataURL("image/png");
+    }
+
+    function render3DChargeDockPNG() {
+      const c = document.createElement("canvas");
+      c.width = 720; c.height = 460;
+      const ctx = c.getContext("2d");
+
+      const bg = ctx.createRadialGradient(360, 210, 40, 360, 230, 420);
+      bg.addColorStop(0, "rgba(168,85,247,0.30)");
+      bg.addColorStop(0.55, "#0f172a");
+      bg.addColorStop(1, "#030712");
+      ctx.fillStyle = bg;
+      ctx.fillRect(0, 0, 720, 460);
+
+      ctx.fillStyle = "rgba(0,0,0,0.6)";
+      ctx.beginPath();
+      ctx.ellipse(360, 412, 190, 24, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.fillStyle = "#1e293b";
+      roundRectPath(ctx, 182, 120, 356, 216, 40);
+      ctx.fill();
+      ctx.lineWidth = 3.5;
+      ctx.strokeStyle = "#c084fc";
+      ctx.stroke();
+
+      ctx.fillStyle = "#020617";
+      roundRectPath(ctx, 218, 156, 160, 144, 24);
+      ctx.fill();
+      ctx.lineWidth = 2.5;
+      ctx.strokeStyle = "#34d399";
+      ctx.stroke();
+
+      ctx.fillStyle = "#34d399";
+      ctx.font = "900 44px system-ui, sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText("100%", 298, 224);
+
+      ctx.fillStyle = "#d8b4fe";
+      ctx.font = "800 14px system-ui, sans-serif";
+      ctx.fillText("FAST POWER & AUDIO", 298, 260);
+
+      ctx.fillStyle = "#0f172a";
+      ctx.lineWidth = 3.5;
+      ctx.strokeStyle = "#38bdf8";
+      ctx.beginPath(); ctx.arc(452, 192, 22, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+
+      ctx.strokeStyle = "#c084fc";
+      ctx.beginPath(); ctx.arc(452, 258, 22, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+
+      ctx.fillStyle = "#e9d5ff";
+      ctx.font = "900 16px system-ui, sans-serif";
+      ctx.fillText("3D MAGNETIC CHARGING & AUDIO HUB", 360, 370);
+
+      return c.toDataURL("image/png");
     }
 
     const EDITIONS = {
@@ -625,21 +743,21 @@
         name: "Obsidian 3D",
         oldPrice: 169,
         price: 129,
-        img: make3DWatchRender("#10b981", "AETHERX OBSIDIAN", "AMOLED • GPS • 14-DAY BATTERY")
+        img: render3DWatchPNG("#10b981", "AETHERX OBSIDIAN", "AMOLED • GPS • 14-DAY BATTERY")
       },
       gold: {
         id: "gold",
         name: "Royal Gold",
         oldPrice: 189,
         price: 149,
-        img: make3DWatchRender("#f59e0b", "AETHERX ROYAL GOLD", "LUXURY FINISH • SAPPHIRE GLASS")
+        img: render3DWatchPNG("#f59e0b", "AETHERX ROYAL GOLD", "LUXURY FINISH • SAPPHIRE GLASS")
       },
       propack: {
         id: "propack",
         name: "Pro Bundle",
         oldPrice: 229,
         price: 179,
-        img: make3DChargeDockRender()
+        img: render3DChargeDockPNG()
       }
     };
 
@@ -838,8 +956,8 @@
     function selectHeroAngle(angle) {
       const imgEl = document.getElementById("heroProductImg");
       if (angle === "watch") imgEl.src = EDITIONS[selectedEditionKey].img;
-      else if (angle === "glasses") imgEl.src = make3DEyewearRender();
-      else imgEl.src = make3DChargeDockRender();
+      else if (angle === "glasses") imgEl.src = render3DEyewearPNG();
+      else imgEl.src = render3DChargeDockPNG();
     }
 
     function chooseEdition(key) {
@@ -1041,10 +1159,9 @@
       }
     }
 
-    // Populate feature highlight 3D renders
-    document.getElementById("featImg1").src = make3DWatchRender("#10b981", "3D WATCH FACE", "CRISP DISPLAY & DIAL");
-    document.getElementById("featImg2").src = make3DEyewearRender();
-    document.getElementById("featImg3").src = make3DChargeDockRender();
+    document.getElementById("featImg1").src = render3DWatchPNG("#10b981", "3D WATCH FACE", "CRISP DISPLAY & DIAL");
+    document.getElementById("featImg2").src = render3DEyewearPNG();
+    document.getElementById("featImg3").src = render3DChargeDockPNG();
 
     chooseEdition("obsidian");
     syncLandingUI();
